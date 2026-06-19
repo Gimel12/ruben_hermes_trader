@@ -1,0 +1,18 @@
+# User-owned data — never part of a Hermes distribution
+.env
+auth.json
+memories/
+sessions/
+state.db
+state.db-shm
+state.db-wal
+logs/
+workspace/
+plans/
+home/
+skins/
+*_cache/
+local/
+
+# Skills bundle manifest is local bookkeeping
+skills/.bundled_manifest

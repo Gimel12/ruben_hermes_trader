@@ -1,0 +1,23 @@
+name: ruben_option_trader
+version: 1.0.0
+description: "Autonomous options trading agent on grok-4.3, bundled with a full skills catalog plus Higgsfield (image/video) and Postiz (social scheduling) MCP integrations"
+hermes_requires: ">=0.12.0"
+author: "Ruben"
+license: "MIT"
+
+env_requires:
+  - name: XAI_API_KEY
+    description: "xAI API key for grok-4.3 model access"
+    required: true
+  - name: OPENAI_API_KEY
+    description: "OpenAI API key (used for auxiliary tasks and fallbacks)"
+    required: false
+    default: ""
+  - name: POSTIZ_API_KEY
+    description: "Postiz API key for the postiz MCP server (social media scheduling)"
+    required: false
+    default: ""
+  - name: MCP_HIGGSFIELD_API_KEY
+    description: "Higgsfield API key for the higgsfield MCP server (image/video generation)"
+    required: false
+    default: ""
